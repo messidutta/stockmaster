@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": "f1UXebtoqxPr8AnlEu7qU",
+      "name": "Test User",
+      "email": "test@test.com",
+      "password": "$2b$10$iBJK2LoSz8EgJXVNKmqs0ucpiuOAaGfsbho2rAPsRZ5jg8N61Mdvi"
+    }
+  ],
+  "products": [
+    {
+      "id": "TGryRaW5ErfSiYtRhnWCi",
+      "name": "dps",
+      "sku": "d1504"
+    },
+    {
+      "id": "zhD63EpXmnnNBpqPIu6kP",
+      "name": "ups",
+      "sku": "u2806"
+    },
+    {
+      "id": "bNk8l5lVm2_lSqWJMLUNY",
+      "name": "ups",
+      "sku": "u2806"
+    }
+  ],
+  "warehouses": [
+    {
+      "id": "wh_main",
+      "name": "Main Warehouse",
+      "location": "Default"
+    }
+  ],
+  "stocks": [
+    {
+      "id": "JMro-gneo3fl8nFLPAHuU",
+      "productId": "TGryRaW5ErfSiYtRhnWCi",
+      "warehouseId": "wh_main",
+      "quantity": 250
+    },
+    {
+      "id": "D9eAl5XXVj8tWkQ11AQQI",
+      "productId": "zhD63EpXmnnNBpqPIu6kP",
+      "warehouseId": "wh_main",
+      "quantity": 100
+    },
+    {
+      "id": "iISCCI-2FPBVCUekizWVe",
+      "productId": "bNk8l5lVm2_lSqWJMLUNY",
+      "warehouseId": "wh_main",
+      "quantity": 200
+    }
+  ],
+  "movements": [
+    {
+      "id": "BvCbEaNx6h5XLnsFVKjek",
+      "type": "RECEIPT",
+      "productId": "TGryRaW5ErfSiYtRhnWCi",
+      "warehouseId": "wh_main",
+      "quantity": 50,
+      "createdAt": "2025-11-22T10:30:17.029Z"
+    }
+  ]
+}
